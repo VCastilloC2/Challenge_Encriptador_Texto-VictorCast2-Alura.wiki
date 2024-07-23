@@ -1,6 +1,6 @@
-# Encriptador de Texto
+# Bienvenido a la Wiki del Proyecto Encriptador de Texto
 
-Bienvenido al proyecto Encriptador de Texto. Este proyecto tiene como objetivo proporcionar una interfaz web para encriptar y desencriptar mensajes de texto utilizando reglas específicas.
+Este proyecto permite encriptar y desencriptar texto utilizando un sencillo algoritmo de sustitución. La interfaz de usuario está construida con HTML y CSS, y las funcionalidades de encriptado, desencriptado y copiado al portapapeles están implementadas en JavaScript.
 
 ## Contenidos
 
