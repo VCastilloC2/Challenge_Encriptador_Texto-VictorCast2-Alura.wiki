@@ -1,5 +1,3 @@
-# Objetivo
-
 El objetivo de este proyecto es permitir a los usuarios encriptar y desencriptar mensajes de texto utilizando una serie de reglas de sustitución específicas. Esto se logra a través de una interfaz web sencilla y fácil de usar.
 
 ## Reglas de Encriptación
